@@ -1,9 +1,10 @@
-# 问小懂 · 安装包下载
+# 问小懂 · 在线使用与安装包下载
 
 问小懂是面向哈威在校学生的个人助理，帮你查看课表、考试与校园资讯，安排待办和专注时间。项目由个人开发，非校方官方应用。
 
-| 平台 | 下载与更新 | 安装说明 |
+| 平台 | 访问与下载 | 使用说明 |
 | --- | --- | --- |
+| 🌐 Web 网页版 | **[立即使用问小懂](https://wenxiaodong.braveniu.top/)** | 无需安装，与安卓共用账号。请使用自己的设备，离开前退出登录 |
 | Android 安卓 | **[下载问小懂 0.28 · APK · 14 MB](https://github.com/Braveliu66/wenxiaodong/releases/download/android-v0.28/WenXiaoDong-0.28.apk)** | Android 8.0 及以上，选择 `.apk` 文件 |
 | Android 管理端 | **[下载问小懂管理 0.3 · APK · 7.6 MB](https://github.com/Braveliu66/wenxiaodong/releases/download/android-v0.28/WenXiaoDong-Admin-0.3.apk)** | 原「有谱审核」，仅供授权管理员使用，首次安装需配对 |
 | HarmonyOS 鸿蒙原生 | 待发布 | 等待适用于普通设备的原生版本 |
