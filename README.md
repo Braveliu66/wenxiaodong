@@ -6,15 +6,15 @@
 | --- | --- | --- |
 | 🌐 Web 网页版 | **[立即使用问小懂](https://wenxiaodong.braveniu.top/)** | 无需安装，与安卓共用账号。请使用自己的设备，离开前退出登录 |
 | Android 安卓 | **[下载问小懂 0.33 · APK · 14.4 MiB](https://github.com/Braveliu66/wenxiaodong/releases/download/android-v0.33/WenXiaoDong-0.33.apk)** | Android 8.0 及以上，已有正式版可直接覆盖安装 |
-| Android 管理端 | **[下载问小懂管理 0.5 · APK · 7.6 MiB](https://github.com/Braveliu66/wenxiaodong/releases/download/android-v0.33/WenXiaoDong-Admin-0.5.apk)** | 原「有谱审核」，仅供授权管理员使用，首次安装需配对 |
+| Android 管理端 | **[下载问小懂管理 0.6 · APK · 7.6 MiB](https://github.com/Braveliu66/wenxiaodong/releases/download/android-admin-v0.6/WenXiaoDong-Admin-0.6.apk)** | 原「有谱审核」，仅供授权管理员使用，首次安装需配对 |
 | HarmonyOS 鸿蒙原生 | 待发布 | 等待适用于普通设备的原生版本 |
 
-[安卓 0.33 与管理端 0.5 更新说明和校验值](https://github.com/Braveliu66/wenxiaodong/releases/tag/android-v0.33) · [全部版本](https://github.com/Braveliu66/wenxiaodong/releases) · [公开反馈](https://github.com/Braveliu66/wenxiaodong/issues/new)
+[安卓 0.33 更新说明和校验值](https://github.com/Braveliu66/wenxiaodong/releases/tag/android-v0.33) · [管理端 0.6 更新说明和校验值](https://github.com/Braveliu66/wenxiaodong/releases/tag/android-admin-v0.6) · [全部版本](https://github.com/Braveliu66/wenxiaodong/releases) · [公开反馈](https://github.com/Braveliu66/wenxiaodong/issues/new)
 
 ## 本次更新
 
 - **问小懂 0.33** 精简《教务登录与同步说明》，写明手机上的教务资料和登录凭据如何加密保存，以及退出后哪些资料会保留。登录和同步流程不变。
-- **问小懂管理 0.5** 超级管理员可在「待审核 → 服务器资源」查看 CPU、内存、磁盘、API 进程和数据库连接池用量。页面每 15 秒刷新，也可手动刷新。Docker 环境显示容器可见的系统用量。管理端还包含 0.4 的任务委托审核、下架和举报处理。
+- **问小懂管理 0.6** 超级管理员可在「待审核 → 服务器资源」切换整机、容器和服务。支持最近 10 分钟实时曲线、24 小时和 7 天趋势。轻点指标名称可切换指标，轻点曲线可查看对应时间的读数。普通学生无需安装管理端。
 
 ## 下载和更新
 
