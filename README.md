@@ -5,19 +5,16 @@
 | 平台 | 访问与下载 | 使用说明 |
 | --- | --- | --- |
 | 🌐 Web 网页版 | **[立即使用问小懂](https://wenxiaodong.braveniu.top/)** | 无需安装，与安卓共用账号。请使用自己的设备，离开前退出登录 |
-| Android 安卓 | **[下载问小懂 0.32 · APK · 14.4 MiB](https://github.com/Braveliu66/wenxiaodong/releases/download/android-v0.32/WenXiaoDong-0.32.apk)** | Android 8.0 及以上，已有正式版可直接覆盖安装 |
-| Android 管理端 | **[下载问小懂管理 0.3 · APK · 7.6 MB](https://github.com/Braveliu66/wenxiaodong/releases/download/android-v0.28/WenXiaoDong-Admin-0.3.apk)** | 原「有谱审核」，仅供授权管理员使用，首次安装需配对 |
+| Android 安卓 | **[下载问小懂 0.33 · APK · 14.4 MiB](https://github.com/Braveliu66/wenxiaodong/releases/download/android-v0.33/WenXiaoDong-0.33.apk)** | Android 8.0 及以上，已有正式版可直接覆盖安装 |
+| Android 管理端 | **[下载问小懂管理 0.5 · APK · 7.6 MiB](https://github.com/Braveliu66/wenxiaodong/releases/download/android-v0.33/WenXiaoDong-Admin-0.5.apk)** | 原「有谱审核」，仅供授权管理员使用，首次安装需配对 |
 | HarmonyOS 鸿蒙原生 | 待发布 | 等待适用于普通设备的原生版本 |
 
-[安卓 0.32 更新说明与校验值](https://github.com/Braveliu66/wenxiaodong/releases/tag/android-v0.32) · [管理端 0.3](https://github.com/Braveliu66/wenxiaodong/releases/tag/android-v0.28) · [全部版本](https://github.com/Braveliu66/wenxiaodong/releases) · [公开反馈](https://github.com/Braveliu66/wenxiaodong/issues/new)
+[安卓 0.33 与管理端 0.5 更新说明和校验值](https://github.com/Braveliu66/wenxiaodong/releases/tag/android-v0.33) · [全部版本](https://github.com/Braveliu66/wenxiaodong/releases) · [公开反馈](https://github.com/Braveliu66/wenxiaodong/issues/new)
 
 ## 本次更新
 
-- **消息列表** 长按可删除通知，或从本机列表移除会话。移除会话会保留聊天记录，收到新消息后会话会重新出现。
-- **同频交友** 双方互选成功后显示祝贺提示，可以从结果卡直接聊天。
-- **通知与登录** 首次使用时可选择开启通知，跳过后不再重复提示。教务登录超时时会显示处理建议。
-- **校园资讯** 八个公开栏目每天按北京时间 08:00 至 20:00 每整点更新，夜间暂停。
-- **问小懂管理 0.3** 可覆盖更新本站的有谱审核 0.1。两种管理员都可搜索、筛选和下架六类帖子。超级管理员还可查看反馈、处理举报和交友申诉。
+- **问小懂 0.33** 精简《教务登录与同步说明》，写明手机上的教务资料和登录凭据如何加密保存，以及退出后哪些资料会保留。登录和同步流程不变。
+- **问小懂管理 0.5** 超级管理员可在「待审核 → 服务器资源」查看 CPU、内存、磁盘、API 进程和数据库连接池用量。页面每 15 秒刷新，也可手动刷新。Docker 环境显示容器可见的系统用量。管理端还包含 0.4 的任务委托审核、下架和举报处理。
 
 ## 下载和更新
 
@@ -28,6 +25,10 @@
 5. 从 0.31 起，也可通过「我的 → 检查更新」查看服务器提供的版本，下载并校验后由你确认安装。旧版用户请先手动覆盖安装一次。
 
 ## 使用与反馈
+
+问小懂由学生开发，非学校官方应用。请仅使用本人账号。登录教务时，开发者的个人服务器会接收学号、密码和验证码，代为登录并保存校方会话和同步资料。安卓客户端优先经 FRP 将 HTTPS 请求转到个人服务器，连接失败时改用 Cloudflare，由其解密后再加密转发。
+
+手机上的教务资料按账号加密保存，登录凭据单独加密。退出会清除本机登录凭据，保留手机上的加密副本和服务器上的同步资料。AI 读取教务资料需要另行授权。
 
 使用教务功能前，请阅读应用内的登录说明和授权范围。门户已登录但个人信息暂时为空时，可稍后在「个人信息」点一次「同步教务」，请勿频繁登录。
 
