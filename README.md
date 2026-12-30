@@ -5,16 +5,17 @@
 | 平台 | 访问与下载 | 使用说明 |
 | --- | --- | --- |
 | 🌐 Web 网页版 | **[立即使用问小懂](https://wenxiaodong.braveniu.top/)** | 无需安装，与安卓共用账号。请使用自己的设备，离开前退出登录 |
-| Android 安卓 | **[下载问小懂 0.29 · APK · 14.2 MB](https://github.com/Braveliu66/wenxiaodong/releases/download/android-v0.29/WenXiaoDong-0.29.apk)** | Android 8.0 及以上，已有正式版可直接覆盖安装 |
+| Android 安卓 | **[下载问小懂 0.31 · APK · 14.3 MB](https://github.com/Braveliu66/wenxiaodong/releases/download/android-v0.31/WenXiaoDong-0.31.apk)** | Android 8.0 及以上，已有正式版可直接覆盖安装 |
 | Android 管理端 | **[下载问小懂管理 0.3 · APK · 7.6 MB](https://github.com/Braveliu66/wenxiaodong/releases/download/android-v0.28/WenXiaoDong-Admin-0.3.apk)** | 原「有谱审核」，仅供授权管理员使用，首次安装需配对 |
 | HarmonyOS 鸿蒙原生 | 待发布 | 等待适用于普通设备的原生版本 |
 
-[安卓 0.29 更新说明与校验值](https://github.com/Braveliu66/wenxiaodong/releases/tag/android-v0.29) · [管理端 0.3](https://github.com/Braveliu66/wenxiaodong/releases/tag/android-v0.28) · [全部版本](https://github.com/Braveliu66/wenxiaodong/releases) · [公开反馈](https://github.com/Braveliu66/wenxiaodong/issues/new)
+[安卓 0.31 更新说明与校验值](https://github.com/Braveliu66/wenxiaodong/releases/tag/android-v0.31) · [管理端 0.3](https://github.com/Braveliu66/wenxiaodong/releases/tag/android-v0.28) · [全部版本](https://github.com/Braveliu66/wenxiaodong/releases) · [公开反馈](https://github.com/Braveliu66/wenxiaodong/issues/new)
 
 ## 本次更新
 
-- **问小懂 0.29** 在「我的 → 外观与主题」切换四套配色和明暗模式。新增五种校园桌面组件、AI 用量与费用统计，以及消息提醒自检和服务公告。
-- **聊天与组队** 长按聊天气泡即可复制、回复或在发送后两分钟内撤回支持的消息。网页版也可发起组队、审批申请和聊天。
+- **问小懂 0.31** 新增奶蛙 Agent 2.0、模型调用限额、个人成长档案、明文 ZIP 备份和待办日历。请妥善保管备份文件。
+- **应用内更新** 在「我的 → 检查更新」直接从问小懂服务器下载，校验后由你确认安装。交流群号在「我的」底部。0.29 或 0.30 用户请先手动覆盖安装一次。
+- **包含 0.30 的更新** 同频交友新轮次先完成 8 道引导题，其余自愿填写。校园任务支持多人接单、分别沟通和确认完成。
 - **问小懂管理 0.3** 可覆盖更新本站的有谱审核 0.1。两种管理员都可搜索、筛选和下架六类帖子。超级管理员还可查看反馈、处理举报和交友申诉。
 
 ## 下载和更新
