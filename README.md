@@ -5,17 +5,18 @@
 | 平台 | 访问与下载 | 使用说明 |
 | --- | --- | --- |
 | 🌐 Web 网页版 | **[立即使用问小懂](https://wenxiaodong.braveniu.top/)** | 无需安装，与安卓共用账号。请使用自己的设备，离开前退出登录 |
-| Android 安卓 | **[下载问小懂 0.31 · APK · 14.3 MB](https://github.com/Braveliu66/wenxiaodong/releases/download/android-v0.31/WenXiaoDong-0.31.apk)** | Android 8.0 及以上，已有正式版可直接覆盖安装 |
+| Android 安卓 | **[下载问小懂 0.32 · APK · 14.4 MiB](https://github.com/Braveliu66/wenxiaodong/releases/download/android-v0.32/WenXiaoDong-0.32.apk)** | Android 8.0 及以上，已有正式版可直接覆盖安装 |
 | Android 管理端 | **[下载问小懂管理 0.3 · APK · 7.6 MB](https://github.com/Braveliu66/wenxiaodong/releases/download/android-v0.28/WenXiaoDong-Admin-0.3.apk)** | 原「有谱审核」，仅供授权管理员使用，首次安装需配对 |
 | HarmonyOS 鸿蒙原生 | 待发布 | 等待适用于普通设备的原生版本 |
 
-[安卓 0.31 更新说明与校验值](https://github.com/Braveliu66/wenxiaodong/releases/tag/android-v0.31) · [管理端 0.3](https://github.com/Braveliu66/wenxiaodong/releases/tag/android-v0.28) · [全部版本](https://github.com/Braveliu66/wenxiaodong/releases) · [公开反馈](https://github.com/Braveliu66/wenxiaodong/issues/new)
+[安卓 0.32 更新说明与校验值](https://github.com/Braveliu66/wenxiaodong/releases/tag/android-v0.32) · [管理端 0.3](https://github.com/Braveliu66/wenxiaodong/releases/tag/android-v0.28) · [全部版本](https://github.com/Braveliu66/wenxiaodong/releases) · [公开反馈](https://github.com/Braveliu66/wenxiaodong/issues/new)
 
 ## 本次更新
 
-- **问小懂 0.31** 新增奶蛙 Agent 2.0、模型调用限额、个人成长档案、明文 ZIP 备份和待办日历。请妥善保管备份文件。
-- **应用内更新** 在「我的 → 检查更新」直接从问小懂服务器下载，校验后由你确认安装。交流群号在「我的」底部。0.29 或 0.30 用户请先手动覆盖安装一次。
-- **包含 0.30 的更新** 同频交友新轮次先完成 8 道引导题，其余自愿填写。校园任务支持多人接单、分别沟通和确认完成。
+- **消息列表** 长按可删除通知，或从本机列表移除会话。移除会话会保留聊天记录，收到新消息后会话会重新出现。
+- **同频交友** 双方互选成功后显示祝贺提示，可以从结果卡直接聊天。
+- **通知与登录** 首次使用时可选择开启通知，跳过后不再重复提示。教务登录超时时会显示处理建议。
+- **校园资讯** 八个公开栏目每天按北京时间 08:00 至 20:00 每整点更新，夜间暂停。
 - **问小懂管理 0.3** 可覆盖更新本站的有谱审核 0.1。两种管理员都可搜索、筛选和下架六类帖子。超级管理员还可查看反馈、处理举报和交友申诉。
 
 ## 下载和更新
@@ -24,6 +25,7 @@
 2. 在版本页展开 **Assets（附件）**，选择安装包。GitHub 自动生成的 **Source code** 压缩包无法安装。
 3. 如需核对文件完整性，请将安装包的 SHA-256 与该版本公布的校验值比对。若不一致，请停止安装。
 4. 更新前请备份重要资料。若系统提示签名冲突，请先保留旧应用，卸载可能会清除仅保存在手机上的数据。
+5. 从 0.31 起，也可通过「我的 → 检查更新」查看服务器提供的版本，下载并校验后由你确认安装。旧版用户请先手动覆盖安装一次。
 
 ## 使用与反馈
 
