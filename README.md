@@ -5,15 +5,15 @@
 | 平台 | 访问与下载 | 使用说明 |
 | --- | --- | --- |
 | 🌐 Web 网页版 | **[立即使用问小懂](https://wenxiaodong.braveniu.top/)** | 无需安装，与安卓共用账号。请使用自己的设备，离开前退出登录 |
-| Android 安卓 | **[下载问小懂 0.34 · APK · 14.4 MiB](https://github.com/Braveliu66/wenxiaodong/releases/download/android-v0.34/WenXiaoDong-0.34.apk)** | Android 8.0 及以上，已有正式版可直接覆盖安装 |
+| Android 安卓 | **[下载问小懂 0.35 · APK · 14.4 MiB](https://github.com/Braveliu66/wenxiaodong/releases/download/android-v0.35/WenXiaoDong-0.35.apk)** | Android 8.0 及以上，已有正式版可直接覆盖安装 |
 | Android 管理端 | **[下载问小懂管理 0.6 · APK · 7.6 MiB](https://github.com/Braveliu66/wenxiaodong/releases/download/android-admin-v0.6/WenXiaoDong-Admin-0.6.apk)** | 原「有谱审核」，仅供授权管理员使用，首次安装需配对 |
 | HarmonyOS 鸿蒙原生 | 待发布 | 等待适用于普通设备的原生版本 |
 
-[安卓 0.34 更新说明和校验值](https://github.com/Braveliu66/wenxiaodong/releases/tag/android-v0.34) · [管理端 0.6 更新说明和校验值](https://github.com/Braveliu66/wenxiaodong/releases/tag/android-admin-v0.6) · [全部版本](https://github.com/Braveliu66/wenxiaodong/releases) · [公开反馈](https://github.com/Braveliu66/wenxiaodong/issues/new)
+[安卓 0.35 更新说明和校验值](https://github.com/Braveliu66/wenxiaodong/releases/tag/android-v0.35) · [管理端 0.6 更新说明和校验值](https://github.com/Braveliu66/wenxiaodong/releases/tag/android-admin-v0.6) · [全部版本](https://github.com/Braveliu66/wenxiaodong/releases) · [公开反馈](https://github.com/Braveliu66/wenxiaodong/issues/new)
 
 ## 本次更新
 
-- **问小懂 0.34** 修复部分手机上奶蛙回复闪退、校园资讯和校招加载失败的问题，改善 API Key 粘贴和 Android 8 闲置集市选图兼容性。「功能 → 校园生活」新增哈小工和哈威工具箱，点击后由系统浏览器打开。
+- **问小懂 0.35** 12 月 31 日首页新增跨年倒计时。点「放烟花」，再轻点年份，就能点亮爱心、换一句校园祝福。元旦零点在前台自动播放，当天还可从首页重播。
 - **问小懂管理 0.6** 超级管理员可在「待审核 → 服务器资源」切换整机、容器和服务。支持最近 10 分钟实时曲线、24 小时和 7 天趋势。轻点指标名称可切换指标，轻点曲线可查看对应时间的读数。普通学生无需安装管理端。
 
 ## 下载和更新
